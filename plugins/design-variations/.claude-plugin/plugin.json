@@ -1,0 +1,26 @@
+{
+  "name": "design-variations",
+  "displayName": "Design Variations",
+  "version": "1.0.0",
+  "description": "See several design options before you choose one. Explores different layouts, styles and visual directions for an app screen, website, landing page or component, compares the trade-offs, then combines the parts you like. For when you can't describe what you want but know it when you see it, or the first version looks too generic. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand.",
+  "author": {
+    "name": "Subframe",
+    "url": "https://www.subframe.com"
+  },
+  "homepage": "https://www.subframe.com",
+  "repository": "https://github.com/SubframeApp/design-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.subframe.com/agent/mcp-server",
+  "supportUrl": "https://docs.subframe.com/faq",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "design-variations",
+    "mockups",
+    "options",
+    "compare",
+    "ui",
+    "inspiration"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "app-redesign",
+  "displayName": "App Redesign",
+  "version": "1.0.0",
+  "description": "Redesign an existing app or website that works but looks generic, dated or AI-made. Finds what makes it look that way, shows new design directions before changing your code, then applies the one you pick screen by screen, keeping your features and content. Works with React, Vue, Tailwind, or plain HTML and CSS. Optional: the Subframe connector, a free Figma alternative, to compare redesigns side by side on a design canvas and adjust your pick by hand.",
+  "author": {
+    "name": "Subframe",
+    "url": "https://www.subframe.com"
+  },
+  "homepage": "https://www.subframe.com",
+  "repository": "https://github.com/SubframeApp/design-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.subframe.com/agent/mcp-server",
+  "supportUrl": "https://docs.subframe.com/faq",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "redesign",
+    "restyle",
+    "modernize",
+    "ui-refresh",
+    "website-redesign",
+    "design-audit"
+  ]
+}

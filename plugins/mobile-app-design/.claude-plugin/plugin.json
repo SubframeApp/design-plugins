@@ -1,0 +1,26 @@
+{
+  "name": "mobile-app-design",
+  "displayName": "Mobile App Design",
+  "version": "1.0.0",
+  "description": "Design or redesign mobile app screens for iPhone and Android that look polished and professional, not AI-generated. Plan the flow, then design the home screen, onboarding, sign-up, profile, checkout and settings, in light and dark mode. See and approve the screens before you build them in React Native, Flutter, Swift or Kotlin. Optional: the Subframe connector, a free Figma alternative, to view the whole flow on a design canvas, edit it by hand and click through it.",
+  "author": {
+    "name": "Subframe",
+    "url": "https://www.subframe.com"
+  },
+  "homepage": "https://www.subframe.com",
+  "repository": "https://github.com/SubframeApp/design-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.subframe.com/agent/mcp-server",
+  "supportUrl": "https://docs.subframe.com/faq",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "mobile-app",
+    "ios",
+    "android",
+    "react-native",
+    "flutter",
+    "onboarding"
+  ]
+}

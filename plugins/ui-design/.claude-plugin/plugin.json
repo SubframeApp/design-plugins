@@ -1,0 +1,26 @@
+{
+  "name": "ui-design",
+  "displayName": "UI Design",
+  "version": "1.0.0",
+  "description": "Improve the UI of any app or website, or design a new screen, even if you're not a designer. Makes it look polished, modern and consistent by fixing layout, spacing, typography, color and visual hierarchy, and explains each change in plain words. Start from a screenshot, a link or your code. Works with React, Tailwind, or plain HTML and CSS. Optional: the Subframe connector, a visual design tool and free Figma alternative, to edit the UI by hand instead of describing every change.",
+  "author": {
+    "name": "Subframe",
+    "url": "https://www.subframe.com"
+  },
+  "homepage": "https://www.subframe.com",
+  "repository": "https://github.com/SubframeApp/design-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.subframe.com/agent/mcp-server",
+  "supportUrl": "https://docs.subframe.com/faq",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "ui",
+    "ux",
+    "typography",
+    "layout",
+    "visual-hierarchy",
+    "tailwind"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "online-store-design",
+  "displayName": "Online Store Design",
+  "version": "1.0.0",
+  "description": "Design or redesign an online store that looks like a real brand, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Makes products, prices, sizes and delivery easy to find. Reviews an existing store and shows the new pages before you change the live one. Optional: the Subframe connector to see every store page side by side on a design canvas and edit it by hand.",
+  "author": {
+    "name": "Subframe",
+    "url": "https://www.subframe.com"
+  },
+  "homepage": "https://www.subframe.com",
+  "repository": "https://github.com/SubframeApp/design-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.subframe.com/agent/mcp-server",
+  "supportUrl": "https://docs.subframe.com/faq",
+  "privacyPolicyUrl": "https://policies.subframe.com/privacy",
+  "termsOfServiceUrl": "https://policies.subframe.com/tos",
+  "keywords": [
+    "ecommerce",
+    "online-store",
+    "product-page",
+    "checkout",
+    "cart",
+    "shopify"
+  ]
+}
