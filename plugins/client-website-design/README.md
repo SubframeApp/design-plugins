@@ -1,6 +1,6 @@
 # Client Website Design
 
-Design client websites that look custom and high quality, from first brief to approved design. Turn what you know about the business into two or three distinct homepage directions, help the client pick one, then carry it across every page before you build. For freelancers, agencies and web studios pitching or redesigning a site.
+Design client websites that look custom and high quality, from first brief to approved design. Turn what you know about the business into two or three distinct homepage directions, help the client pick the one that reflects their taste, then carry it across every page before you build. For freelancers, agencies and web studios pitching or redesigning a site.
 
 ## Try asking
 
@@ -12,9 +12,9 @@ Design client websites that look custom and high quality, from first brief to ap
 
 | Skill | What it does |
 | --- | --- |
-| **client-website-design** | Design a website for a client, from first brief to approved design, so it looks custom and not like a template. |
+| **client-website-design** | Design a website for a client, from first brief to approved design, so it looks custom and reflects the client's taste, not a template. |
 | **client-brief** | Turn rough notes, a call, an email thread or a current website into a clear client brief for a website project, with the questions still open. |
-| **homepage-directions** | Create two or three clearly different homepage directions for a client and help them choose one. |
+| **homepage-directions** | Create two or three clearly different homepage directions for a client and help them choose the one that reflects their taste. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.
 

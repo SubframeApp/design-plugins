@@ -1,6 +1,6 @@
 # Marketing Design
 
-Design or redesign a marketing website so every page looks like one brand: homepage, pricing, features, about, customer stories and blog. Sets the typography, color and image style once, then keeps it consistent across the whole site. For startups and small teams who want a modern, professional website without hiring a designer.
+Design or redesign a marketing website so every page looks like one brand and reflects your taste: homepage, pricing, features, about, customer stories and blog. Sets the typography, color and image style once, then keeps it consistent across the whole site. For startups and small teams who want a modern, professional website without hiring a designer.
 
 ## Try asking
 
@@ -12,9 +12,9 @@ Design or redesign a marketing website so every page looks like one brand: homep
 
 | Skill | What it does |
 | --- | --- |
-| **marketing-site-design** | Design or redesign a multi-page marketing website so homepage, features, about, customer stories, blog and contact look like one brand. |
-| **pricing-page** | Design or redesign a pricing page where people can quickly tell which plan is for them and what it costs. |
-| **brand-style** | Set a simple visual style for a brand: typography, colors, spacing, image style and buttons, written down so every page matches. |
+| **marketing-site-design** | Design or redesign a multi-page marketing website so homepage, features, about, customer stories, blog and contact look like one brand and reflect your taste. |
+| **pricing-page** | Design or redesign a pricing page that looks professional, reflects your taste and matches the rest of the site. |
+| **brand-style** | Set a simple visual style for a brand that reflects your taste: typography, colors, spacing, image style and buttons, written down so every page matches. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.
 

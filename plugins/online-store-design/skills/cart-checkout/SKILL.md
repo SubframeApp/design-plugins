@@ -1,6 +1,6 @@
 ---
 name: cart-checkout
-description: "Design or redesign the cart and checkout of an online store so people can finish without surprises: totals, delivery, guest checkout, forms and errors. Use when asked for a cart page, cart drawer, checkout flow or order confirmation, or when shoppers leave before paying."
+description: "Design or redesign the cart and checkout of an online store that looks professional and reflects your taste: totals, delivery, guest checkout, forms and errors. Use when asked for a cart page, cart drawer, checkout flow or order confirmation, or when shoppers leave before paying."
 ---
 
 # Design a cart and checkout

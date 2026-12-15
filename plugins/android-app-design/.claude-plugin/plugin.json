@@ -2,7 +2,7 @@
   "name": "android-app-design",
   "displayName": "Android App Design",
   "version": "1.0.0",
-  "description": "Design or redesign Android app screens that look modern and feel at home on Android. Covers the home screen, navigation, lists, forms, settings and dark mode, for small and large phones. Review an existing app to find what looks plain, crowded or generic, then see the new screens before changing your Kotlin, Flutter or React Native code. Optional: the Subframe connector to lay out every screen on a design canvas and edit it by hand.",
+  "description": "Design or redesign Android app screens that look modern and polished and reflect your taste. Covers the home screen, navigation, lists, forms, settings and dark mode, for small and large phones. Review an existing app to find what looks plain, crowded or generic, then see the new screens before changing your code. Optional: the Subframe connector to lay out every screen on a design canvas and edit it by hand.",
   "author": {
     "name": "Subframe",
     "url": "https://www.subframe.com"
@@ -21,6 +21,7 @@
     "jetpack-compose",
     "kotlin",
     "mobile-app",
-    "navigation"
+    "navigation",
+    "taste"
   ]
 }

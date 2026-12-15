@@ -1,6 +1,6 @@
 ---
 name: hero-section
-description: "Write and design the top of a homepage or landing page: headline, supporting line, button and main image. Use when asked for a hero section, a better headline, \"visitors don't get what we do\", above-the-fold design, or several hero options to compare."
+description: "Write and design the top of a homepage or landing page: headline, supporting line, button and main image, in a look that reflects your taste. Use when asked for a hero section, a better headline, \"visitors don't get what we do\", above-the-fold design, or several hero options to compare."
 ---
 
 # Design a hero section

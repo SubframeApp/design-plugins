@@ -1,6 +1,6 @@
 # Design Variations
 
-See several design options before you choose one. Explores different layouts, styles and visual directions for an app screen, website, landing page or component, compares the trade-offs, then combines the parts you like. For when you can't describe what you want but know it when you see it, or the first version looks too generic.
+See several design options and pick the one that reflects your taste. Explores different layouts, styles and visual directions for an app screen, website, landing page or component, so you can compare them before you build. For when the first version looks too generic.
 
 ## Try asking
 
@@ -12,9 +12,9 @@ See several design options before you choose one. Explores different layouts, st
 
 | Skill | What it does |
 | --- | --- |
-| **design-variations** | Create several different design options for an app screen, website, landing page or component, so someone can pick by looking. |
-| **compare-designs** | Compare two or more designs and explain the trade-offs so someone can choose with confidence. |
-| **combine-designs** | Combine the best parts of several designs into one that still looks like a single idea. |
+| **design-variations** | Create several different design options for an app screen, website, landing page or component, so someone can compare them and pick the one that reflects their taste. |
+| **compare-designs** | Compare two or more designs so someone can pick the one that fits their taste. |
+| **combine-designs** | Combine the best parts of several designs into one consistent design that reflects your taste. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.
 

@@ -1,6 +1,6 @@
 # Android App Design
 
-Design or redesign Android app screens that look modern and feel at home on Android. Covers the home screen, navigation, lists, forms, settings and dark mode, for small and large phones. Review an existing app to find what looks plain, crowded or generic, then see the new screens before changing your Kotlin, Flutter or React Native code.
+Design or redesign Android app screens that look modern and polished and reflect your taste. Covers the home screen, navigation, lists, forms, settings and dark mode, for small and large phones. Review an existing app to find what looks plain, crowded or generic, then see the new screens before changing your code.
 
 ## Try asking
 
@@ -12,10 +12,10 @@ Design or redesign Android app screens that look modern and feel at home on Andr
 
 | Skill | What it does |
 | --- | --- |
-| **android-app-design** | Design Android app screens that look modern and feel at home on Android, and see them before building. |
+| **android-app-design** | Design Android app screens that look modern and reflect your taste, and see them before building. |
 | **android-navigation** | Choose and design navigation for an Android app: bottom bar, rail, drawer, tabs, top bar and back behavior. |
-| **android-app-redesign** | Redesign an existing Android app that looks plain, crowded, dated or AI-made, and show the new screens before changing code. |
-| **android-app-review** | Review an Android app's screens and list what looks plain, crowded or out of place on Android, most important first, then show a fixed version. |
+| **android-app-redesign** | Redesign an existing Android app that looks plain, crowded, dated or AI-made, and show new screens that reflect your taste before changing code. |
+| **android-app-review** | Review an Android app's screens and list what looks plain, crowded or generic, most important first, then show a fixed version. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.
 

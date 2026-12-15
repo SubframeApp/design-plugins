@@ -1,6 +1,6 @@
 ---
 name: design-variations
-description: "Create several different design options for an app screen, website, landing page or component, so someone can pick by looking. Use when asked for variations, alternatives, options or versions of a design, \"show me a few directions\", \"I'll know it when I see it\", or when the first version looks too generic."
+description: "Create several different design options for an app screen, website, landing page or component, so someone can compare them and pick the one that reflects their taste. Use when asked for variations, alternatives, options or versions of a design, \"show me a few directions\", or when the first version looks too generic."
 ---
 
 # Create design variations

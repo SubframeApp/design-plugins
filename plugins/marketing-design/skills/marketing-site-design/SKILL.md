@@ -1,6 +1,6 @@
 ---
 name: marketing-site-design
-description: "Design or redesign a multi-page marketing website so homepage, features, about, customer stories, blog and contact look like one brand. Use when a startup or small team needs a company website, wants new marketing pages that match the existing ones, or has a site where every page looks different."
+description: "Design or redesign a multi-page marketing website so homepage, features, about, customer stories, blog and contact look like one brand and reflect your taste. Use when a startup or small team needs a company website, wants new marketing pages that match the existing ones, or has a site where every page looks different."
 ---
 
 # Design a marketing site

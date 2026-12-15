@@ -1,6 +1,6 @@
 ---
 name: online-store-design
-description: "Design or redesign an online store that looks like a real brand: store homepage, category pages and the path to buying, for phones first. Use when asked to design an ecommerce site, web shop, Shopify or WooCommerce storefront, or to make a store look less like a template."
+description: "Design or redesign an online store that looks like a real brand and reflects your taste: store homepage, category pages and the path to buying, for phones first. Use when asked to design an ecommerce site, web shop, Shopify or WooCommerce storefront, or to make a store look less like a template."
 ---
 
 # Design an online store

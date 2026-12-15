@@ -1,19 +1,19 @@
 # App Redesign
 
-Redesign an existing app or website that works but looks generic, dated or AI-made. Finds what makes it look that way, shows new design directions before changing your code, then applies the one you pick screen by screen, keeping your features and content. Works with React, Vue, Tailwind, or plain HTML and CSS.
+Redesign an existing app or website that works but looks generic, dated or AI-made. Finds what makes it look that way, shows new design directions that reflect your taste before changing your code, then applies the one you pick screen by screen, keeping your features and content. Works with React, Vue, Tailwind, or plain HTML and CSS.
 
 ## Try asking
 
 - "My app works but it looks AI-made. Show me a few new directions."
 - "Why does my website look dated?"
-- "Redesign our company website, but keep the pages that get traffic."
+- "Redesign our company website, but keep our content."
 
 ## What's inside
 
 | Skill | What it does |
 | --- | --- |
-| **app-redesign** | Redesign an existing app or web app that works but looks generic, dated or AI-made, without losing features. Shows new directions before any code changes, then applies the chosen one screen by screen. |
-| **website-redesign** | Redesign an existing website that looks dated, generic or template-made, keeping its content, pages and search traffic. Shows new directions before changing the site. |
+| **app-redesign** | Redesign an existing app or web app that works but looks generic, dated or AI-made, without losing features. Shows new directions that reflect your taste before any code changes, then applies the chosen one screen by screen. |
+| **website-redesign** | Redesign an existing website that looks dated, generic or template-made, keeping its content and pages. Shows new directions that reflect your taste before changing the site. |
 | **design-audit** | Find out why an app or website looks generic, dated, inconsistent or AI-generated, with evidence for each cause and what to fix first. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.

@@ -1,6 +1,6 @@
 ---
 name: android-app-design
-description: "Design Android app screens that look modern and feel at home on Android, and see them before building. Use when asked to design an Android app, a Material or Material 3 screen, a list, form, settings or home screen for Android, or a UI in Jetpack Compose, Kotlin, Flutter or React Native for Android."
+description: "Design Android app screens that look modern and reflect your taste, and see them before building. Use when asked to design an Android app, a Material or Material 3 screen, a list, form, settings or home screen for Android, or a UI in Jetpack Compose, Kotlin, Flutter or React Native for Android."
 ---
 
 # Design Android app screens

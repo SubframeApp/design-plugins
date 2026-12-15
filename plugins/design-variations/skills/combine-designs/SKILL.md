@@ -1,6 +1,6 @@
 ---
 name: combine-designs
-description: "Combine the best parts of several designs into one that still looks like a single idea. Use when someone says \"I like the header from A and the colors from B\", \"mix these\", \"merge version 1 and 3\", or wants a final design from parts of several mockups or screenshots."
+description: "Combine the best parts of several designs into one consistent design that reflects your taste. Use when someone says \"I like the header from A and the colors from B\", \"mix these\", \"merge version 1 and 3\", or wants a final design from parts of several mockups or screenshots."
 ---
 
 # Combine designs

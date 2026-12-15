@@ -1,6 +1,6 @@
 # Homepage Design
 
-Design or redesign a homepage or landing page that looks professional and distinctive, not like generic AI slop. Say what you do in one clear headline, choose a visual direction, then design the hero, proof, features, pricing and call to action for desktop and mobile. Reviews your current page and shows what to fix before you change the live site.
+Design or redesign a homepage or landing page that looks professional and reflects your taste, not generic AI slop. Choose a visual direction, then design the hero, proof, features, pricing and call to action for desktop and mobile. Reviews your current page and shows what to fix before you change the live site.
 
 ## Try asking
 
@@ -12,9 +12,9 @@ Design or redesign a homepage or landing page that looks professional and distin
 
 | Skill | What it does |
 | --- | --- |
-| **homepage-design** | Design a homepage or landing page that looks professional and distinctive, with a clear headline, hero, proof, features, pricing and call to action. |
-| **hero-section** | Write and design the top of a homepage or landing page: headline, supporting line, button and main image. |
-| **homepage-redesign** | Redesign an existing homepage or landing page that looks generic, dated or doesn't convert, and show the new version before changing the live site. |
+| **homepage-design** | Design a homepage or landing page that looks professional and reflects your taste: hero, proof, features, pricing and call to action. |
+| **hero-section** | Write and design the top of a homepage or landing page: headline, supporting line, button and main image, in a look that reflects your taste. |
+| **homepage-redesign** | Redesign an existing homepage or landing page that looks generic, dated or doesn't convert, and show a new version that reflects your taste before changing the live site. |
 | **homepage-review** | Review a homepage or landing page, pick the fixes that matter most, then show a fixed version. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.

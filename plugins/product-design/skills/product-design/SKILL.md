@@ -1,6 +1,6 @@
 ---
 name: product-design
-description: "Design a new app or feature before building it: turn an idea into screens, compare a few directions and agree on one before any code is written. Use when someone has an app idea, says \"design this before we build it\", wants UI/UX or product design help, asks for wireframes or mockups of something new, or is a founder or product manager without a designer."
+description: "Design a new app or feature before building it: turn an idea into screens, compare a few directions and agree on one that reflects your taste before any code is written. Use when someone has an app idea, says \"design this before we build it\", wants UI/UX or product design help, asks for wireframes or mockups of something new, or is a founder or product manager without a designer."
 ---
 
 # Design a product before building it

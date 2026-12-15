@@ -1,6 +1,6 @@
 ---
 name: client-website-design
-description: "Design a website for a client, from first brief to approved design, so it looks custom and not like a template. Use when a freelancer, agency or web studio is designing or pitching a small-business, restaurant, clinic, law firm, contractor, portfolio or company website, or redesigning a client's old site."
+description: "Design a website for a client, from first brief to approved design, so it looks custom and reflects the client's taste, not a template. Use when a freelancer, agency or web studio is designing or pitching a small-business, restaurant, clinic, law firm, contractor, portfolio or company website, or redesigning a client's old site."
 ---
 
 # Design a client website

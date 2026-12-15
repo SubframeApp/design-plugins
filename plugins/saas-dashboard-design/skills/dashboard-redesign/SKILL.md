@@ -1,6 +1,6 @@
 ---
 name: dashboard-redesign
-description: "Redesign an existing dashboard, admin console or web app screen that is cluttered, dated or generic, and show the new version before changing code. Use when someone says their dashboard looks messy, boring, like a template or AI-made, is hard to read, or asks to modernize or clean it up."
+description: "Redesign an existing dashboard, admin console or web app screen that is cluttered, dated or generic, and show a new version that reflects your taste before changing code. Use when someone says their dashboard looks messy, boring, like a template or AI-made, is hard to read, or asks to modernize or clean it up."
 ---
 
 # Redesign a dashboard

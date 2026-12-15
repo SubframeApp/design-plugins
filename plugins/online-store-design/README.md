@@ -1,6 +1,6 @@
 # Online Store Design
 
-Design or redesign an online store that looks like a real brand, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Makes products, prices, sizes and delivery easy to find. Reviews an existing store and shows the new pages before you change the live one.
+Design or redesign an online store that looks like a real brand and reflects your taste, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed for phones first. Reviews an existing store and shows the new pages before you change the live one.
 
 ## Try asking
 
@@ -12,9 +12,9 @@ Design or redesign an online store that looks like a real brand, not a template.
 
 | Skill | What it does |
 | --- | --- |
-| **online-store-design** | Design or redesign an online store that looks like a real brand: store homepage, category pages and the path to buying, for phones first. |
-| **product-page** | Design or redesign a product page for an online store: photos, price, sizes and options, delivery, reviews and the buy button. |
-| **cart-checkout** | Design or redesign the cart and checkout of an online store so people can finish without surprises: totals, delivery, guest checkout, forms and errors. |
+| **online-store-design** | Design or redesign an online store that looks like a real brand and reflects your taste: store homepage, category pages and the path to buying, for phones first. |
+| **product-page** | Design or redesign a product page for an online store that reflects your taste: photos, price, sizes and options, delivery, reviews and the buy button. |
+| **cart-checkout** | Design or redesign the cart and checkout of an online store that looks professional and reflects your taste: totals, delivery, guest checkout, forms and errors. |
 | **online-store-review** | Review an online store as a shopper and list what stops people buying, most important first, then show fixed pages. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.

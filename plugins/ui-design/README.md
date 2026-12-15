@@ -1,6 +1,6 @@
 # UI Design
 
-Improve the UI of any app or website, or design a new screen, even if you're not a designer. Makes it look polished, modern and consistent by fixing layout, spacing, typography, color and visual hierarchy, and explains each change in plain words. Start from a screenshot, a link or your code. Works with React, Tailwind, or plain HTML and CSS.
+Improve the UI of any app or website, or design a new screen, even if you're not a designer. Makes it look polished, modern, consistent and true to your taste by fixing layout, spacing, typography, color and visual hierarchy. Start from a screenshot, a link or your code. Works with React, Tailwind, or plain HTML and CSS.
 
 ## Try asking
 
@@ -12,9 +12,9 @@ Improve the UI of any app or website, or design a new screen, even if you're not
 
 | Skill | What it does |
 | --- | --- |
-| **ui-design** | Design a new screen, component or interface for any app or website that looks polished and fits the product. |
-| **ui-polish** | Make an existing interface look better without redesigning it: fix spacing, alignment, type, color and visual hierarchy, and explain each change in plain words. |
-| **ui-review** | Review a screen, page or component and say what looks off and why, in plain words, most important first. |
+| **ui-design** | Design a new screen, component or interface for any app or website that looks polished, reflects your taste and fits the product. |
+| **ui-polish** | Make an existing interface look better without redesigning it: fix spacing, alignment, type, color and visual hierarchy. |
+| **ui-review** | Review a screen, page or component and say what looks off and why, most important first. |
 
 You see a new design before it goes into your app. When you ask for a clean-up, the polish skill changes the styling directly, keeps a copy of the original and explains each change. The plugin contains no scripts.
 

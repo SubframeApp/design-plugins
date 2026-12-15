@@ -1,6 +1,6 @@
 # Mobile App Design
 
-Design or redesign mobile app screens for iPhone and Android that look polished and professional, not AI-generated. Plan the flow, then design the home screen, onboarding, sign-up, profile, checkout and settings, in light and dark mode. See and approve the screens before you build them in React Native, Flutter, Swift or Kotlin.
+Design or redesign mobile app screens for iPhone and Android that look polished and professional and reflect your taste, not AI-generated. Plan the flow, then design the home screen, onboarding, sign-up, profile, checkout and settings, in light and dark mode. See and approve the screens before you build them in React Native, Flutter, Swift or Kotlin.
 
 ## Try asking
 
@@ -12,7 +12,7 @@ Design or redesign mobile app screens for iPhone and Android that look polished 
 
 | Skill | What it does |
 | --- | --- |
-| **mobile-app-design** | Design mobile app screens for iPhone and Android that look polished and professional, and see them before building. |
+| **mobile-app-design** | Design mobile app screens for iPhone and Android that look polished and professional and reflect your taste, and see them before building. |
 | **mobile-flow** | Plan a mobile app flow such as onboarding, sign-up, checkout, booking or a paywall, step by step, before designing or building the screens. |
 | **mobile-review** | Review mobile app screens or a whole flow, rank the problems by how much they hurt, then show a fixed version. |
 

@@ -1,6 +1,6 @@
 ---
 name: android-app-review
-description: "Review an Android app's screens and list what looks plain, crowded or out of place on Android, most important first, then show a fixed version. Use when asked for feedback on an Android UI, \"why does my Android app look bad\", a Material design check, or a check before a Play Store release."
+description: "Review an Android app's screens and list what looks plain, crowded or generic, most important first, then show a fixed version. Use when asked for feedback on an Android UI, \"why does my Android app look bad\", a Material design check, or a check before a Play Store release."
 ---
 
 # Review an Android app

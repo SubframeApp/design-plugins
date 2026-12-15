@@ -2,7 +2,7 @@
   "name": "client-website-design",
   "displayName": "Client Website Design",
   "version": "1.0.0",
-  "description": "Design client websites that look custom and high quality, from first brief to approved design. Turn what you know about the business into two or three distinct homepage directions, help the client pick one, then carry it across every page before you build. For freelancers, agencies and web studios pitching or redesigning a site. Optional: the Subframe connector to put website mockups on a design canvas, share a view-only link and make changes by hand.",
+  "description": "Design client websites that look custom and high quality, from first brief to approved design. Turn what you know about the business into two or three distinct homepage directions, help the client pick the one that reflects their taste, then carry it across every page before you build. For freelancers, agencies and web studios pitching or redesigning a site. Optional: the Subframe connector to put website mockups on a design canvas, make changes by hand and export a PDF to share.",
   "author": {
     "name": "Subframe",
     "url": "https://www.subframe.com"
@@ -21,6 +21,7 @@
     "freelancer",
     "agency",
     "website-mockup",
-    "pitch"
+    "pitch",
+    "taste"
   ]
 }

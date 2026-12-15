@@ -1,6 +1,6 @@
 ---
 name: ui-polish
-description: "Make an existing interface look better without redesigning it: fix spacing, alignment, type, color and visual hierarchy, and explain each change in plain words. Use when someone says the UI looks off, ugly, unprofessional, inconsistent or \"not quite right\", or asks to polish, clean up or improve how a page or app looks."
+description: "Make an existing interface look better without redesigning it: fix spacing, alignment, type, color and visual hierarchy. Use when someone says the UI looks off, ugly, unprofessional, inconsistent or \"not quite right\", or asks to polish, clean up or improve how a page or app looks."
 ---
 
 # Polish an interface

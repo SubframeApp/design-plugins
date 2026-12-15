@@ -1,6 +1,6 @@
 ---
 name: homepage-directions
-description: "Create two or three clearly different homepage directions for a client and help them choose one. Use when asked for homepage concepts, design options to pitch or present to a client, a mood or style direction for a website, or when a client can't say what they want."
+description: "Create two or three clearly different homepage directions for a client and help them choose the one that reflects their taste. Use when asked for homepage concepts, design options to pitch or present to a client, a mood or style direction for a website, or when a client can't say what they want."
 ---
 
 # Create homepage directions

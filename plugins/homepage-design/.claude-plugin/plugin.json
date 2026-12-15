@@ -2,7 +2,7 @@
   "name": "homepage-design",
   "displayName": "Homepage Design",
   "version": "1.0.0",
-  "description": "Design or redesign a homepage or landing page that looks professional and distinctive, not like generic AI slop. Say what you do in one clear headline, choose a visual direction, then design the hero, proof, features, pricing and call to action for desktop and mobile. Reviews your current page and shows what to fix before you change the live site. Optional: the Subframe connector for inspiration from real landing pages and a design canvas to compare versions and edit by hand.",
+  "description": "Design or redesign a homepage or landing page that looks professional and reflects your taste, not generic AI slop. Choose a visual direction, then design the hero, proof, features, pricing and call to action for desktop and mobile. Reviews your current page and shows what to fix before you change the live site. Optional: the Subframe connector for inspiration from real landing pages and a design canvas to compare versions and edit by hand.",
   "author": {
     "name": "Subframe",
     "url": "https://www.subframe.com"
@@ -21,6 +21,7 @@
     "hero-section",
     "website",
     "copywriting",
-    "call-to-action"
+    "call-to-action",
+    "taste"
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: saas-dashboard-design
-description: "Design a SaaS dashboard or web app screen that looks professional and makes the next step obvious: charts, tables, filters and navigation. Use when asked to design or build a dashboard, analytics page, admin console, CRM, orders, inventory, billing or portal screen, or to make a web app look like a finished product."
+description: "Design a SaaS dashboard or web app screen that looks professional, reflects your taste and makes the next step obvious: charts, tables, filters and navigation. Use when asked to design or build a dashboard, analytics page, admin console, CRM, orders, inventory, billing or portal screen, or to make a web app look like a finished product."
 ---
 
 # Design a SaaS dashboard

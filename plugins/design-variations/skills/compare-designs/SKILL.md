@@ -1,6 +1,6 @@
 ---
 name: compare-designs
-description: "Compare two or more designs and explain the trade-offs so someone can choose with confidence. Use when asked \"which version is better\", \"A or B\", to compare mockups, screenshots, themes, layouts or an old and new design, or when a team can't agree on a design."
+description: "Compare two or more designs so someone can pick the one that fits their taste. Use when asked \"which version is better\", \"A or B\", to compare mockups, screenshots, themes, layouts or an old and new design, or when a team can't agree on a design."
 ---
 
 # Compare designs

@@ -2,7 +2,7 @@
   "name": "product-design",
   "displayName": "Product Design",
   "version": "1.0.0",
-  "description": "Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on the screens before any code is written. UI/UX and product design help for founders and product managers without a designer. Optional: the Subframe connector, a free Figma alternative, to see every screen on a design canvas, edit it by hand and link screens into a clickable prototype.",
+  "description": "Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on screens that reflect your taste before any code is written. UI/UX and product design help for founders and product managers without a designer. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand.",
   "author": {
     "name": "Subframe",
     "url": "https://www.subframe.com"
@@ -21,6 +21,7 @@
     "user-flow",
     "ui-ux",
     "mockups",
-    "prototype"
+    "prototype",
+    "taste"
   ]
 }

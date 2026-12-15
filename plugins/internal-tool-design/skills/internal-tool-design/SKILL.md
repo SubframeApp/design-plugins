@@ -1,6 +1,6 @@
 ---
 name: internal-tool-design
-description: "Design an internal tool, back-office or operations app that looks professional and is quick to use all day. Use when asked to design or build a tool for a team: an employee or HR portal, CRM, inventory, booking, scheduling, approvals, support or order-management app, or to replace a spreadsheet with an app."
+description: "Design an internal tool, back-office or operations app that looks professional, reflects your taste and is easy to use. Use when asked to design or build a tool for a team: an employee or HR portal, CRM, inventory, booking, scheduling, approvals, support or order-management app, or to replace a spreadsheet with an app."
 ---
 
 # Design an internal tool

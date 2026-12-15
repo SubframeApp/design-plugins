@@ -1,6 +1,6 @@
 # Product Design
 
-Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on the screens before any code is written. UI/UX and product design help for founders and product managers without a designer.
+Design a new app or feature before you build it. Turn an idea into user flows, wireframes and UI mockups, compare a few directions, and agree on screens that reflect your taste before any code is written. UI/UX and product design help for founders and product managers without a designer.
 
 ## Try asking
 
@@ -12,7 +12,7 @@ Design a new app or feature before you build it. Turn an idea into user flows, w
 
 | Skill | What it does |
 | --- | --- |
-| **product-design** | Design a new app or feature before building it: turn an idea into screens, compare a few directions and agree on one before any code is written. |
+| **product-design** | Design a new app or feature before building it: turn an idea into screens, compare a few directions and agree on one that reflects your taste before any code is written. |
 | **user-flow** | Map the steps someone takes through an app or website, from where they start to the moment they're done, then find steps to cut. |
 | **design-decisions** | Work through a product design choice and write down what was decided and why. |
 

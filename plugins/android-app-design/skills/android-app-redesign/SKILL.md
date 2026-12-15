@@ -1,6 +1,6 @@
 ---
 name: android-app-redesign
-description: "Redesign an existing Android app that looks plain, crowded, dated or AI-made, and show the new screens before changing code. Use when someone says their Android app looks ugly, old, generic or like a default template, or asks to modernize, restyle or improve an Android UI in Kotlin, Compose, XML views, Flutter or React Native."
+description: "Redesign an existing Android app that looks plain, crowded, dated or AI-made, and show new screens that reflect your taste before changing code. Use when someone says their Android app looks ugly, old, generic or like a default template, or asks to modernize, restyle or improve an Android UI in Kotlin, Compose, XML views, Flutter or React Native."
 ---
 
 # Redesign an Android app

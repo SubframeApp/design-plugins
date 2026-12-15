@@ -1,6 +1,6 @@
 ---
 name: ui-design
-description: "Design a new screen, component or interface for any app or website that looks polished and fits the product. Use when asked to design or build a UI, page, form, modal, card or settings screen, make something look good from the start, or when someone without design skills wants a professional interface."
+description: "Design a new screen, component or interface for any app or website that looks polished, reflects your taste and fits the product. Use when asked to design or build a UI, page, form, modal, card or settings screen, make something look good from the start, or when someone without design skills wants a professional interface."
 ---
 
 # Design an interface

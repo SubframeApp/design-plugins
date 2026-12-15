@@ -1,6 +1,6 @@
 ---
 name: admin-panel
-description: "Design an admin panel or back-office screen: data tables, filters, record pages, forms and bulk actions, with safe destructive actions. Use when asked to design or build an admin panel, admin console, management screen, user or order management, a CRUD interface, or to tidy up a dense table."
+description: "Design an admin panel or back-office screen: data tables, filters, record pages and forms, in a look that reflects your taste. Use when asked to design or build an admin panel, admin console, management screen, user or order management, a CRUD interface, or to tidy up a dense table."
 ---
 
 # Design an admin panel

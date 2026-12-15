@@ -1,6 +1,6 @@
 ---
 name: ui-review
-description: "Review a screen, page or component and say what looks off and why, in plain words, most important first. Use when asked for UI/UX feedback, a design critique, \"does this look good\", \"what's wrong with this design\", \"why does this look AI-generated\", or a second opinion from a screenshot, link or code."
+description: "Review a screen, page or component and say what looks off and why, most important first. Use when asked for UI/UX feedback, a design critique, \"does this look good\", \"what's wrong with this design\", \"why does this look AI-generated\", or a second opinion from a screenshot, link or code."
 ---
 
 # Review an interface

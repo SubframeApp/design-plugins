@@ -1,6 +1,6 @@
 ---
 name: homepage-redesign
-description: "Redesign an existing homepage or landing page that looks generic, dated or doesn't convert, and show the new version before changing the live site. Use when someone shares a link or screenshot and asks to redesign, improve, refresh or fix their homepage or landing page."
+description: "Redesign an existing homepage or landing page that looks generic, dated or doesn't convert, and show a new version that reflects your taste before changing the live site. Use when someone shares a link or screenshot and asks to redesign, improve, refresh or fix their homepage or landing page."
 ---
 
 # Redesign a homepage

@@ -1,6 +1,6 @@
 ---
 name: app-redesign
-description: "Redesign an existing app or web app that works but looks generic, dated or AI-made, without losing features. Shows new directions before any code changes, then applies the chosen one screen by screen. Use when someone says \"redesign my app\", \"make it look better\", \"it looks AI-generated\", \"modernize the UI\" or \"it works but it's ugly\"."
+description: "Redesign an existing app or web app that works but looks generic, dated or AI-made, without losing features. Shows new directions that reflect your taste before any code changes, then applies the chosen one screen by screen. Use when someone says \"redesign my app\", \"make it look better\", \"it looks AI-generated\", \"modernize the UI\" or \"it works but it's ugly\"."
 ---
 
 # Redesign an app

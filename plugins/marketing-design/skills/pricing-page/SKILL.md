@@ -1,6 +1,6 @@
 ---
 name: pricing-page
-description: "Design or redesign a pricing page where people can quickly tell which plan is for them and what it costs. Use when asked for a pricing page, pricing table, plan comparison, subscription tiers or upgrade screen, or when visitors are confused by pricing."
+description: "Design or redesign a pricing page that looks professional, reflects your taste and matches the rest of the site. Use when asked for a pricing page, pricing table, plan comparison, subscription tiers or upgrade screen, or when visitors are confused by pricing."
 ---
 
 # Design a pricing page

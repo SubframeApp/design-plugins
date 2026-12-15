@@ -1,6 +1,6 @@
 ---
 name: website-redesign
-description: "Redesign an existing website that looks dated, generic or template-made, keeping its content, pages and search traffic. Shows new directions before changing the site. Use when asked to redesign, refresh or modernize a company, portfolio, nonprofit or small-business website, from a link, screenshots or code."
+description: "Redesign an existing website that looks dated, generic or template-made, keeping its content and pages. Shows new directions that reflect your taste before changing the site. Use when asked to redesign, refresh or modernize a company, portfolio, nonprofit or small-business website, from a link, screenshots or code."
 ---
 
 # Redesign a website

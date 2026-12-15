@@ -1,6 +1,6 @@
 # SaaS Dashboard Design
 
-Design or redesign a SaaS dashboard or web app so it looks like a professional product, not a generic template. Pick the numbers that matter, then lay out charts, tables, filters and navigation so people see what to do next. For analytics, CRM, orders, inventory and billing, on desktop and mobile. Review the mockups before changing your code.
+Design or redesign a SaaS dashboard or web app so it looks professional and reflects your taste, not a generic template. Pick the numbers that matter, then lay out charts, tables, filters and navigation so people see what to do next. For analytics, CRM, orders, inventory and billing, on desktop and mobile. Review the mockups before changing your code.
 
 ## Try asking
 
@@ -12,9 +12,9 @@ Design or redesign a SaaS dashboard or web app so it looks like a professional p
 
 | Skill | What it does |
 | --- | --- |
-| **saas-dashboard-design** | Design a SaaS dashboard or web app screen that looks professional and makes the next step obvious: charts, tables, filters and navigation. |
+| **saas-dashboard-design** | Design a SaaS dashboard or web app screen that looks professional, reflects your taste and makes the next step obvious: charts, tables, filters and navigation. |
 | **dashboard-metrics** | Choose the few numbers a dashboard should show, define each one clearly and decide how to chart it. |
-| **dashboard-redesign** | Redesign an existing dashboard, admin console or web app screen that is cluttered, dated or generic, and show the new version before changing code. |
+| **dashboard-redesign** | Redesign an existing dashboard, admin console or web app screen that is cluttered, dated or generic, and show a new version that reflects your taste before changing code. |
 | **saas-dashboard-review** | Review a dashboard or web app screen and list what makes it hard to read or use, most important first, then show a fixed version. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.

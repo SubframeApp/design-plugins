@@ -1,6 +1,6 @@
 ---
 name: dashboard-layout
-description: "Lay out a dashboard for an internal team: what goes where, what needs attention first, and how people get from a number to the work. Use when asked to arrange or design an internal, operations, sales, support or warehouse dashboard, a home screen for an internal tool, or a wall display."
+description: "Lay out a dashboard for an internal team: what goes where and what needs attention first. Use when asked to arrange or design an internal, operations, sales, support or warehouse dashboard, a home screen for an internal tool, or a wall display."
 ---
 
 # Lay out an internal dashboard

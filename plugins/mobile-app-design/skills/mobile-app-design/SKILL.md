@@ -1,6 +1,6 @@
 ---
 name: mobile-app-design
-description: "Design mobile app screens for iPhone and Android that look polished and professional, and see them before building. Use when asked to design an app, an app UI, a home screen, onboarding, sign-up, profile, checkout or settings screen, or app mockups, for React Native, Expo, Flutter, Swift, Kotlin or a mobile web app."
+description: "Design mobile app screens for iPhone and Android that look polished and professional and reflect your taste, and see them before building. Use when asked to design an app, an app UI, a home screen, onboarding, sign-up, profile, checkout or settings screen, or app mockups, for React Native, Expo, Flutter, Swift, Kotlin or a mobile web app."
 ---
 
 # Design mobile app screens

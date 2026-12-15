@@ -2,7 +2,7 @@
   "name": "design-variations",
   "displayName": "Design Variations",
   "version": "1.0.0",
-  "description": "See several design options before you choose one. Explores different layouts, styles and visual directions for an app screen, website, landing page or component, compares the trade-offs, then combines the parts you like. For when you can't describe what you want but know it when you see it, or the first version looks too generic. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand.",
+  "description": "See several design options and pick the one that reflects your taste. Explores different layouts, styles and visual directions for an app screen, website, landing page or component, so you can compare them before you build. For when the first version looks too generic. Optional: the Subframe connector, a free Figma alternative, to compare variations side by side on a design canvas and edit them by hand.",
   "author": {
     "name": "Subframe",
     "url": "https://www.subframe.com"
@@ -21,6 +21,7 @@
     "options",
     "compare",
     "ui",
-    "inspiration"
+    "inspiration",
+    "taste"
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: homepage-design
-description: "Design a homepage or landing page that looks professional and distinctive, with a clear headline, hero, proof, features, pricing and call to action. Use when asked to design or create a landing page, homepage, waitlist page or product page for a startup, app, SaaS or business, or a page that doesn't look like AI slop."
+description: "Design a homepage or landing page that looks professional and reflects your taste: hero, proof, features, pricing and call to action. Use when asked to design or create a landing page, homepage, waitlist page or product page for a startup, app, SaaS or business, or a page that doesn't look like AI slop."
 ---
 
 # Design a homepage

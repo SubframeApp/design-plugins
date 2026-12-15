@@ -1,6 +1,6 @@
 ---
 name: brand-style
-description: "Set a simple visual style for a brand: typography, colors, spacing, image style and buttons, written down so every page matches. Use when asked for a style guide, brand look, color palette, font pairing or design system for a website, or when pages look inconsistent or have no identity."
+description: "Set a simple visual style for a brand that reflects your taste: typography, colors, spacing, image style and buttons, written down so every page matches. Use when asked for a style guide, brand look, color palette, font pairing or design system for a website, or when pages look inconsistent or have no identity."
 ---
 
 # Set a brand style

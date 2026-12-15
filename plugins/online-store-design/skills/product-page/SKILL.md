@@ -1,6 +1,6 @@
 ---
 name: product-page
-description: "Design or redesign a product page for an online store: photos, price, sizes and options, delivery, reviews and the buy button. Use when asked for a product detail page, PDP, item page or Shopify product template, or when people view products but don't add them to the cart."
+description: "Design or redesign a product page for an online store that reflects your taste: photos, price, sizes and options, delivery, reviews and the buy button. Use when asked for a product detail page, PDP, item page or Shopify product template, or when people view products but don't add them to the cart."
 ---
 
 # Design a product page
