@@ -28,7 +28,7 @@ Add it from the plugin directory in Claude, or in Claude Code:
 
 ## How it uses Subframe
 
-This plugin is made by Subframe, and new designs are made in Subframe. It includes the Subframe connector, at `https://mcp.subframe.com/mcp`. Claude asks you once to connect it, which needs a Subframe account. It's free to start.
+This plugin is made by [Subframe](https://subframe.com), and new designs are made in Subframe. It includes the Subframe connector, at `https://mcp.subframe.com/mcp`. Claude asks you once to connect it, which needs a Subframe account. It's free to start.
 
 Connecting is optional. If you say no, Claude makes a simple mockup as a web page instead. Reviews, plans and advice don't need it. In Subframe you can compare versions side by side and edit them by hand.
 
