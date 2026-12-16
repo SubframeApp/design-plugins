@@ -9,7 +9,7 @@ Judge it by time and mistakes. A plain screen that gets the job done in three cl
 
 ## 1. Pick the real tasks
 
-Ask for the two or three things people do most, and the one mistake everyone has made. If you can't ask, work it out from the code and say that you did. Don't change live data while testing.
+Ask for the two or three things people do most, and the one mistake everyone has made. If you can't ask, work it out from the code and say that you did.
 
 ## 2. Run each task
 

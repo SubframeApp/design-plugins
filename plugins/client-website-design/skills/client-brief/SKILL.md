@@ -48,7 +48,7 @@ Use the client's own phrases where they're vivid. They often become the headline
 
 Could a designer who never met this client start from this page? Does the goal rule anything out? If not, it's too broad.
 
-Leave private remarks and anything about the client's finances out of the version that gets shared. Give the freelancer a clean copy to send, plus a separate list of points to raise. Don't send anything to the client yourself.
+Leave private remarks and anything about the client's finances out of the version that gets shared. Give the freelancer a clean copy to send, plus a separate list of points to raise.
 
 Next, use `homepage-directions`.
 

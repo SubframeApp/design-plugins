@@ -16,7 +16,7 @@ Improve the UI of any app or website, or design a new screen, even if you're not
 | **ui-polish** | Make an existing interface look better and match your taste without redesigning it: fix spacing, alignment, type, color and visual hierarchy. |
 | **ui-review** | Review a screen, page or component and say what looks off and why, most important first. |
 
-You see a new design before it goes into your app. When you ask for a clean-up, the polish skill changes the styling directly, keeps a copy of the original and explains each change. The plugin contains no scripts.
+You see a new design before it goes into your app. When you ask for a clean-up, the polish skill changes the styling directly and explains each change. The plugin contains no scripts.
 
 ## Install
 

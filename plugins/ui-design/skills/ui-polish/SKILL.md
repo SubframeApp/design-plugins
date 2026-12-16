@@ -38,7 +38,7 @@ Ask which changes to keep.
 
 ## 5. Apply
 
-If the person asked you to fix or clean up the page, make the changes and keep a copy of the original files, so any change can be undone. If they only asked what's wrong, or the change goes beyond tidying, show it first and wait for a yes.
+If the person asked you to fix or clean up the page, make the changes. If they only asked what's wrong, or the change goes beyond tidying, show it first and wait for a yes.
 
 Change shared styles or tokens when the problem repeats, and single elements when it doesn't. Don't alter wording, data or behavior unless asked. Check nearby screens that use the same styles, and mention any that shifted.
 

@@ -9,7 +9,7 @@ Shop in it. Pick a likely customer and something they'd want, then try to buy it
 
 ## 1. Go shopping
 
-Start where real shoppers start, often a product page from an ad or search, not the homepage. Find an item, choose options, add it to the cart and go up to payment. Stop before placing a real order. Don't enter anyone's personal or card details. If checkout needs them, review that part from the owner's test mode or screenshots.
+Start where real shoppers start, often a product page from an ad or search, not the homepage. Find an item, choose options, add it to the cart and go up to payment.
 
 Write down each moment of doubt: "How big is it?", "What does delivery cost?", "Is this shop real?"
 
