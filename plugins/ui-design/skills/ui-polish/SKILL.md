@@ -1,6 +1,6 @@
 ---
 name: ui-polish
-description: "Make an existing interface look better without redesigning it: fix spacing, alignment, type, color and visual hierarchy. Use when someone says the UI looks off, ugly, unprofessional, inconsistent or \"not quite right\", or asks to polish, clean up or improve how a page or app looks."
+description: "Make an existing interface look better and match your taste without redesigning it: fix spacing, alignment, type, color and visual hierarchy. Use when someone says the UI looks off, ugly, unprofessional, inconsistent or \"not quite right\", or asks to polish, clean up or improve how a page or app looks."
 ---
 
 # Polish an interface
@@ -20,11 +20,11 @@ List the actual values in use: font sizes, weights, grays, accent colors, gaps, 
 Each step makes the next one easier to judge.
 
 1. **Hierarchy:** make the most important thing clearly lead. Often that means making other things quieter, not making it bigger.
-2. **Spacing:** choose a short scale, such as 4, 8, 12, 16, 24, 32 and 48. Tighten inside groups and open up between them.
+2. **Spacing:** settle on the few gaps the app already uses most, and bring the strays onto them.
 3. **Alignment:** bring stray edges onto shared lines. Align icons with their text.
-4. **Type:** cut down to a few sizes and two weights. Keep long text to about 60 to 75 characters a line. Give headings less line spacing than body text.
-5. **Color:** reduce to a few neutrals and one accent. Check contrast. Remove color that carries no meaning.
-6. **Details:** one corner style, one icon style, one shadow if any. Align numbers in columns.
+4. **Type:** settle on the sizes and weights the app already uses most. Fix lines that are too long or too tight to read comfortably.
+5. **Color:** merge near-duplicates into the brand's own colors. Check contrast.
+6. **Details:** make corners, icons and shadows match the ones used most. Align numbers in columns.
 
 Stop when a change no longer makes a visible difference.
 

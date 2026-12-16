@@ -13,7 +13,7 @@ Design or redesign a SaaS dashboard or web app so it looks professional and refl
 | Skill | What it does |
 | --- | --- |
 | **saas-dashboard-design** | Design a SaaS dashboard or web app screen that looks professional, reflects your taste and makes the next step obvious: charts, tables, filters and navigation. |
-| **dashboard-metrics** | Choose the few numbers a dashboard should show, define each one clearly and decide how to chart it. |
+| **dashboard-metrics** | Choose the few numbers a dashboard should show, define each one clearly and decide what it has to show. |
 | **dashboard-redesign** | Redesign an existing dashboard, admin console or web app screen that is cluttered, dated or generic, and show a new version that reflects your taste before changing code. |
 | **saas-dashboard-review** | Review a dashboard or web app screen and list what makes it hard to read or use, most important first, then show a fixed version. |
 
@@ -35,9 +35,7 @@ Connecting is optional. If you say no, Claude makes a simple mockup as a web pag
 
 ## What it sends
 
-The skills are written instructions. On their own they send nothing to Subframe. Once you connect Subframe, Claude sends it what the design needs, such as your request, page content, and screenshots or images you choose to use, and reads designs back. It also records which designs you pick or turn down, and it can report a problem with Subframe's tools to Subframe.
-
-In Claude Code, Claude may also run Subframe's command-line tool from npm, `@subframe/cli`. It's used to copy an existing web page into your Subframe project, which opens the page in Chrome, and to bring an approved design's code into your project. See the [privacy policy](https://policies.subframe.com/privacy) and [terms](https://policies.subframe.com/tos).
+The skills are written instructions. On their own they send nothing to Subframe. Once you connect Subframe, what Claude shares through the connector goes to Subframe, such as your request, page content and images. See the [privacy policy](https://policies.subframe.com/privacy) and [terms](https://policies.subframe.com/tos).
 
 ## Help
 

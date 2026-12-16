@@ -5,7 +5,7 @@ description: "Set a simple visual style for a brand that reflects your taste: ty
 
 # Set a brand style
 
-Find out what the brand already is. Then set its style in Subframe, so every page can use it.
+Find out what the brand already is. Then design sample pages in Subframe.
 
 ## 1. Gather the brief
 

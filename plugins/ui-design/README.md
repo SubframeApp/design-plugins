@@ -13,7 +13,7 @@ Improve the UI of any app or website, or design a new screen, even if you're not
 | Skill | What it does |
 | --- | --- |
 | **ui-design** | Design a new screen, component or interface for any app or website that looks polished, reflects your taste and fits the product. |
-| **ui-polish** | Make an existing interface look better without redesigning it: fix spacing, alignment, type, color and visual hierarchy. |
+| **ui-polish** | Make an existing interface look better and match your taste without redesigning it: fix spacing, alignment, type, color and visual hierarchy. |
 | **ui-review** | Review a screen, page or component and say what looks off and why, most important first. |
 
 You see a new design before it goes into your app. When you ask for a clean-up, the polish skill changes the styling directly, keeps a copy of the original and explains each change. The plugin contains no scripts.
@@ -34,9 +34,7 @@ Connecting is optional. If you say no, Claude makes a simple mockup as a web pag
 
 ## What it sends
 
-The skills are written instructions. On their own they send nothing to Subframe. Once you connect Subframe, Claude sends it what the design needs, such as your request, page content, and screenshots or images you choose to use, and reads designs back. It also records which designs you pick or turn down, and it can report a problem with Subframe's tools to Subframe.
-
-In Claude Code, Claude may also run Subframe's command-line tool from npm, `@subframe/cli`. It's used to copy an existing web page into your Subframe project, which opens the page in Chrome, and to bring an approved design's code into your project. See the [privacy policy](https://policies.subframe.com/privacy) and [terms](https://policies.subframe.com/tos).
+The skills are written instructions. On their own they send nothing to Subframe. Once you connect Subframe, what Claude shares through the connector goes to Subframe, such as your request, page content and images. See the [privacy policy](https://policies.subframe.com/privacy) and [terms](https://policies.subframe.com/tos).
 
 ## Help
 

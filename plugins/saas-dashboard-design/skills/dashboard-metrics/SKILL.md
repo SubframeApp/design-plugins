@@ -1,6 +1,6 @@
 ---
 name: dashboard-metrics
-description: "Choose the few numbers a dashboard should show, define each one clearly and decide how to chart it. Use when someone asks what to put on a dashboard, which KPIs or metrics matter, has too many charts, or isn't sure how to show a number."
+description: "Choose the few numbers a dashboard should show, define each one clearly and decide what it has to show. Use when someone asks what to put on a dashboard, which KPIs or metrics matter, has too many charts, or isn't sure how to show a number."
 ---
 
 # Choose dashboard metrics
@@ -32,16 +32,18 @@ Write it so two people would calculate the same result:
 
 Check definitions against the code or queries. If the product already shows the same name somewhere with another meaning, flag it. Two numbers with one name destroy trust in both.
 
-## 4. Choose how to show it
+## 4. Say what each number has to show
 
-- One value now: a number with its comparison.
-- Change over time: a line, with the axis starting where it doesn't exaggerate.
-- Comparing items: horizontal bars, sorted, when names are long.
-- Parts of a whole: a stacked bar, or a sentence. Use a pie only for two or three parts.
-- Progress to a target: the number, the target and the days left.
-- Individual things to act on: a table, not a chart.
+Note which of these the person needs to see, and leave the choice of chart to the design:
 
-Say whether up is good or bad for each, since a rise in refunds shouldn't be green.
+- the value right now, and what it's compared with
+- how it changes over time
+- how several items compare
+- what makes up the whole
+- how far it is from a target
+- which items to act on
+
+Say whether up is good or bad for each.
 
 ## 5. Hand over
 

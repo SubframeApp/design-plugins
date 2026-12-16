@@ -14,7 +14,7 @@ Design or redesign internal tools that look professional, reflect your taste and
 | --- | --- |
 | **internal-tool-design** | Design an internal tool, back-office or operations app that looks professional, reflects your taste and is easy to use. |
 | **admin-panel** | Design an admin panel or back-office screen: data tables, filters, record pages and forms, in a look that reflects your taste. |
-| **dashboard-layout** | Lay out a dashboard for an internal team: what goes where and what needs attention first. |
+| **dashboard-layout** | Lay out a dashboard for an internal team, in a look that reflects your taste: what goes where and what needs attention first. |
 | **internal-tool-review** | Review an internal tool or admin panel and list what slows people down, most important first, then show a fixed version. |
 
 You see the design first. Your app or website changes only after you say yes. The plugin contains no scripts.
@@ -35,9 +35,7 @@ Connecting is optional. If you say no, Claude makes a simple mockup as a web pag
 
 ## What it sends
 
-The skills are written instructions. On their own they send nothing to Subframe. Once you connect Subframe, Claude sends it what the design needs, such as your request, page content, and screenshots or images you choose to use, and reads designs back. It also records which designs you pick or turn down, and it can report a problem with Subframe's tools to Subframe.
-
-In Claude Code, Claude may also run Subframe's command-line tool from npm, `@subframe/cli`. It's used to copy an existing web page into your Subframe project, which opens the page in Chrome, and to bring an approved design's code into your project. See the [privacy policy](https://policies.subframe.com/privacy) and [terms](https://policies.subframe.com/tos).
+The skills are written instructions. On their own they send nothing to Subframe. Once you connect Subframe, what Claude shares through the connector goes to Subframe, such as your request, page content and images. See the [privacy policy](https://policies.subframe.com/privacy) and [terms](https://policies.subframe.com/tos).
 
 ## Help
 
