@@ -4,7 +4,7 @@ Design skills for Claude, made by [Subframe](https://www.subframe.com). Each plu
 
 | Plugin | Skills |
 | --- | --- |
-| [Product Design](plugins/product-design) | product-design, user-flow, design-decisions |
+| [Product Design](plugins/product-design) | product-design, user-flow, design-decisions, product-review |
 | [SaaS Dashboard Design](plugins/saas-dashboard-design) | saas-dashboard-design, dashboard-metrics, dashboard-redesign, saas-dashboard-review |
 | [Mobile App Design](plugins/mobile-app-design) | mobile-app-design, mobile-flow, mobile-review |
 | [Android App Design](plugins/android-app-design) | android-app-design, android-navigation, android-app-redesign, android-app-review |
@@ -12,7 +12,7 @@ Design skills for Claude, made by [Subframe](https://www.subframe.com). Each plu
 | [Internal Tool Design](plugins/internal-tool-design) | internal-tool-design, admin-panel, dashboard-layout, internal-tool-review |
 | [App Redesign](plugins/app-redesign) | app-redesign, website-redesign, design-audit |
 | [Homepage Design](plugins/homepage-design) | homepage-design, hero-section, homepage-redesign, homepage-review |
-| [Marketing Design](plugins/marketing-design) | marketing-site-design, pricing-page, brand-style |
+| [Marketing Design](plugins/marketing-design) | marketing-site-design, pricing-page, brand-style, marketing-site-review |
 | [Online Store Design](plugins/online-store-design) | online-store-design, product-page, cart-checkout, online-store-review |
 | [Client Website Design](plugins/client-website-design) | client-website-design, client-brief, homepage-directions |
 | [Design Variations](plugins/design-variations) | design-variations, compare-designs, combine-designs |
